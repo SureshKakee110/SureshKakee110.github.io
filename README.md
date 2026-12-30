@@ -90,15 +90,16 @@ The site currently avoids inventing email addresses, social URLs, earlier employ
 
 ## 6. Project cards — important accuracy note
 
-The six project cards are **illustrative portfolio case studies** based on relevant skill areas:
-1. Financial MIS Dashboard
-2. Product Cost & Variance Analysis
-3. Vendor Outstanding & Ageing
-4. SAP HANA Reporting Automation
-5. Inventory & Stock Ageing
-6. Excel & Power Query Automation
+The six project cards are **capability-based case-study frameworks**. Each card expands to show the business challenge, solution approach, key deliverables, technology and expected business value:
 
-They are not presented as verified public deployments or measured achievements. Before publishing, replace the descriptions and artwork with your own approved examples, screenshots, tools and outcomes. Do not upload employer data, customer/vendor details, credentials, internal SQL, confidential reports or private financial information.
+1. Financial MIS Dashboard
+2. SAP B1 Sales & Freight Reporting
+3. Vendor Outstanding & Ageing
+4. Product Costing & Profitability Analysis
+5. Excel & Power Query Automation
+6. Automated Financial Reporting Pipeline
+
+These descriptions are not a claim that every solution is a completed public deployment or a measured achievement. Before presenting a case study as completed work, confirm your exact contribution and project status, then add only approved evidence and verified outcomes. Do not publish employer data, customer/vendor details, credentials, internal SQL, confidential reports or private financial information.
 
 ## 7. Publish free using GitHub Pages
 
