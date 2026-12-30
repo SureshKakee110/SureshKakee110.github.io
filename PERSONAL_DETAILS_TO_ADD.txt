@@ -1,0 +1,14 @@
+SURESH KAKEE PORTFOLIO — DETAILS TO ADD
+
+1. Professional photograph
+2. Confirmed career dates and earlier employers/designations
+3. Education institution and year (optional)
+4. Verified certifications and awards (optional)
+5. Verified project descriptions, screenshots and outcomes
+6. Public email address
+7. LinkedIn profile URL
+8. GitHub profile URL
+9. Resume PDF (optional)
+
+Privacy reminder: Do not publish employer-confidential SAP data, SQL credentials,
+vendor/customer details, internal reports or unreleased financial information.
